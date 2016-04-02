@@ -1,0 +1,2 @@
+The disconnect button disconnects erlyberly from the remote node it is debugging and shows the connect popup to reconnect to another node.  Its most common use case is for tracing multiple nodes in a cluster. Say we have three nodes with erlyberly connected to one node and traces applied, then activity is happening on another node which isn't being traced.  Use the disconnect button then reconnect to the other node, the traces will be reapplied when erlyberly connects again.
+
