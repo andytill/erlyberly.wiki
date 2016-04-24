@@ -21,3 +21,11 @@ To recompile erlyberly.erl or java source after modifications but not recreate t
     ./mvnw compile
 
 Note usage of `./mvnw`. erlyberly uses [maven-wrapper](https://github.com/takari/maven-wrapper) so that maven does not need to be installed to compile.
+
+### Creating a tag
+
+If you have admin rights on the repo:
+
+	git release:prepare
+
+The tag name should be the tag version. The new development tag should be an incremented version prepended with `-SNAPSHOT`.
