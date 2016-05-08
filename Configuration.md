@@ -36,3 +36,25 @@ cookieName=riak
 argsColumnWidth=299.0
 hideModules=false
 ```
+
+#### New configuration example
+
+```
+hideProcesses = false
+resultColumnWidth = 170.0
+windowHeight = 634.0
+modulesTreePrefWidth = 19.0
+showSourceInSystemEditor = false
+functionNameColumnWidth = 422.0
+termFormatting = "erlang"
+argsColumnWidth = 436.0
+durationNameColumnWidth = 77.0
+regNameColumnWidth = 98.0
+targetNodeName = "d"
+pidColumnWidth = 109.0
+windowWidth = 913.0
+loadModulesRegex = ".*riak.*"
+seqColumnWidth = 53.90243911743164
+cookieName = "d"
+hideModules = false
+```
