@@ -1,6 +1,4 @@
-**Note, this is documentation for an upcoming change and does not currently affect master.**
-
-With [PR #106](https://github.com/andytill/erlyberly/pull/106) erlyberly will use [TOML](https://github.com/toml-lang/toml) for configuration instead of [java properties](https://en.wikipedia.org/wiki/.properties).
+With [PR #106](https://github.com/andytill/erlyberly/pull/106) now merged, erlyberly uses [TOML](https://github.com/toml-lang/toml) for configuration instead of [java properties](https://en.wikipedia.org/wiki/.properties).
 
 The new configuration file name will be `.erlyberly2` either in the home directory or `~/.config/`. If upgrading erlyberly with an existing `~/.erlyberly` file, a file with the new path will be created. The configuration will **not** be automatically copied over from the old file to the new one.  This can be done manually though, and there aren't many properties.
 
