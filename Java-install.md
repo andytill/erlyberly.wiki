@@ -17,3 +17,11 @@ brew update
 brew tap caskroom/cask
 brew install Caskroom/cask/java
 ```
+
+If you see an error on OSX when building that looks something like `...Unsupported major.minor version 51.0...` make sure `JAVA_HOME` is in your path:
+
+`export JAVA_HOME=/Library/Java/JavaVirtualMachines/#{your_jdk_version}.jdk/Contents/Home`
+
+where `#{your_jdk_version}` is your JDK version. (ex. `jdk1.8.0_102`) 
+
+Put it somewhere helpful for you. (ex. `~/.bash_profile`)
