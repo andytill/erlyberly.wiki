@@ -12,8 +12,8 @@ The demos are needed to get the appropriate GUI components for `erlyberly`
 
 Install them with:
 ```
-> sudo rpm -ivh jdk-8u131-linux-x64.rpm 
-> sudo rpm -ivh jdk-8u131-linux-x64-demos.rpm 
+sudo rpm -ivh jdk-8u131-linux-x64.rpm 
+sudo rpm -ivh jdk-8u131-linux-x64-demos.rpm 
 ```
 You now have multiple versions of `java` installed. Maven will compile `erlyberly` but it won't run as per the one-liner - you need to specify the version of `java` to use explicitly like so:
 ```
