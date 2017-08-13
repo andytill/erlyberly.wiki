@@ -26,6 +26,6 @@ Note usage of `./mvnw`. erlyberly uses [maven-wrapper](https://github.com/takari
 
 If you have admin rights on the repo:
 
-	git release:prepare
+	./mvnw release:prepare
 
 The tag name should be the tag version. The new development tag should be an incremented version prepended with `-SNAPSHOT`.
