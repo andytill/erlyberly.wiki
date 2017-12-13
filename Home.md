@@ -14,4 +14,4 @@ This is a publicly editable wiki, please feel free to add documentation or scree
 * Erlyberly was cited as an example JavaFX application in the book [JavaFX 9 by Example](https://www.amazon.co.uk/dp/1484219600)
 * [Elixir Trace Tools](https://www.youtube.com/watch?list=PLqj39LCvnOWZMVugtyKlHMF1o2zPNntFL&v=NBmNDI9OFJk) presentation at ElixirConf.
 * [Debugging & Tracing Elixir Applications](https://zorbash.com/post/debugging-elixir-applications/)
-* [稼働中の Elixir/Erlang アプリケーションをお手軽デバッグトレースできる erlyberly が超便利！](https://qiita.com/rinosamakanata/items/95772a4cc42b3172adc8) (Japanese, requires registration)
+* [稼働中の Elixir/Erlang アプリケーションをお手軽デバッグトレースできる erlyberly が超便利！](https://qiita.com/rinosamakanata/items/95772a4cc42b3172adc8)
